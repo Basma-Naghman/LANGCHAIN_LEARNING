@@ -1,0 +1,34 @@
+{
+
+    "title": "Review",
+    "description": "A review of a product or service",
+    "type": "object",
+    "properties": {
+        "key_themes": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "description": "list of key themes discussed in the review"
+        },
+        "summary": {
+            "type": "string",
+            "description": "explain summary"
+        },
+        "sentiment": {
+            "type": "string",
+            "enum": ["pos", "neg"],
+            "description": "return sentiment as positive , negative or neutral"
+        },
+        "prons": {
+            "$ref": "#/definitions/prons"
+        },
+        "cons": {
+            "$ref": "#/definitions/cons"
+        },
+        "name": {
+            "$ref": "#/definitions/name"
+        }
+    },
+    "required": ["key_themes", "summary", "sentiment"]    
+    }
